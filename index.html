@@ -376,8 +376,8 @@ const DK_HOLIDAYS = [
 // capacity: true = counts towards SP, false = non-capacity (PM/SM)
 const BASE_GROUPS = [
   {id:'af', label:'Agentforce', members:[
-    // Long-term sick leave — kept on the roster but out of the capacity maths
-    {id:'plar', name:'Patrick Larsen',     fte:1.0, capacity:false, note:'On sick leave'},
+    // Currently excluded from the capacity maths; kept on the roster so the history stays
+    {id:'plar', name:'Patrick Larsen',     fte:1.0, capacity:false},
     {id:'kkri', name:'Kasper Kristiansen', fte:1.0, capacity:true},
   ]},
   {id:'sfsc', label:'SFSC', members:[
