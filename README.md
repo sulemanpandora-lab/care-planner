@@ -32,7 +32,8 @@ They also have **separate Google Sheets and separate Apps Script projects**, so 
 ## Features
 
 ### Sprint navigation
-- 2026 (25 sprints) and 2027 (26 sprints), all 2-week cycles, with a year toggle
+- 2026 (27 sprints) and 2027 (26 sprints), with a year toggle. All two-week cycles except **S26 of 2026**, which runs three weeks over the holidays (24 Dec – 13 Jan).
+- S26 and S27 of 2026 have January 2027 dates but belong to Q4-2026, the way the Confluence calendar groups them.
 - The current sprint is highlighted automatically
 
 ### Capacity calendar
